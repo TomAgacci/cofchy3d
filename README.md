@@ -1,3 +1,5 @@
+Cofchy™
+
 # Zero Circle Geometry Standard & STL Measurement Engine v2
 
 Offline JavaScript STL measurement engine and draft geometry encyclopedia. Open `index.html` in a browser, select an ASCII or binary STL, choose input and output units, optionally enter density and target XYZ dimensions in mm, then click Measure STL. Print or export JSON. No dependencies or server required.
